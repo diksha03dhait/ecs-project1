@@ -1,0 +1,11 @@
+
+venv/
+app/venv/
+__pycache__/
+*.pyc
+.git/
+.github/
+terraform/
+.env
+.env.*
+*.log
